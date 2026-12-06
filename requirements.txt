@@ -1,0 +1,7 @@
+# Python dependencies for the Rainfall/Flood notebook
+pandas
+numpy
+matplotlib
+seaborn
+openpyxl
+jupyter
